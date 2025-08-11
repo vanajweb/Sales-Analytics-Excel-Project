@@ -55,3 +55,4 @@ Feel free to explore, modify, and enhance the dashboard as needed.
 ## License
 
 This project is open source and free to use.
+
